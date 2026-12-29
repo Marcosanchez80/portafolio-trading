@@ -33,7 +33,7 @@
   });
 
   /* ---------- Tarjetas de proyectos ---------- */
-  const ESTADOS = { 'Bot Activo': VERDE, 'Open Source': VERDE, 'Código público': VERDE, 'Indicador': ORO, 'En desarrollo': ROJO };
+  const ESTADOS = { 'En línea': VERDE, 'Bot Activo': VERDE, 'Open Source': VERDE, 'Código público': VERDE, 'Indicador': ORO, 'En desarrollo': ROJO };
   const TIPOS = { todos: 'Todos', bot: 'Bots', indicador: 'Indicadores', backtesting: 'Backtesting', plataforma: 'Plataformas' };
 
   const tarjeta = (p) => {

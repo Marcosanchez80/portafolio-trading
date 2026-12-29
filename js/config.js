@@ -25,10 +25,18 @@ window.CONFIG = {
 
   /* PROYECTOS: copia y pega un bloque { ... } para agregar otra tarjeta.
      tipo:    "bot" | "indicador" | "backtesting" | "plataforma"  (lo usan los filtros)
-     estado:  "Código público" | "Open Source" | "Bot Activo" | "Indicador" | "En desarrollo"
+     estado:  "En línea" | "Código público" | "Open Source" | "Bot Activo" | "Indicador" | "En desarrollo"
      enlace:  dirección que abre el botón "Abrir"
      ejemplo: true muestra la marca "Ejemplo"; bórralo cuando sea un proyecto real */
   proyectos: [
+    {
+      titulo: "Fábrica de Traders - Semana de mercados",
+      tipo: "plataforma",
+      estado: "En línea",
+      tecnologias: ["HTML", "JavaScript"],
+      descripcion: "Calendario económico de la semana con bitácora de trading: eliges tu activo, ves los datos que pueden moverlo y anotas tu plan y tus operaciones.",
+      enlace: "https://claude.ai/artifact/BACXAbGJ71atZrh4nuZNWV",
+    },
     {
       titulo: "Fábrica de Traders - Gráficos",
       tipo: "plataforma",
