@@ -1,0 +1,9 @@
+{
+  "name": "portafolio-trading",
+  "private": true,
+  "scripts": {
+    "css": "tailwindcss -i src/estilos.css -o css/estilos.css --minify",
+    "css:watch": "tailwindcss -i src/estilos.css -o css/estilos.css --watch"
+  },
+  "devDependencies": { "tailwindcss": "3.4.17" }
+}
