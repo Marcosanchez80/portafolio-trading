@@ -35,16 +35,12 @@
   /* ---------- Tarjetas de proyectos ---------- */
   const ESTADOS = { 'Bot Activo': VERDE, 'Open Source': VERDE, 'Código público': VERDE, 'Indicador': ORO, 'En desarrollo': ROJO };
   const TIPOS = { todos: 'Todos', bot: 'Bots', indicador: 'Indicadores', backtesting: 'Backtesting', plataforma: 'Plataformas' };
-  const gh = '<svg class="h-5 w-5 flex-none" aria-hidden="true"><use href="#ico-github"/></svg>';
 
   const tarjeta = (p) => {
-    const base = 'relative inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg px-4 font-medium';
-    const repo = p.repo
-      ? `<a href="${esc(p.repo)}" aria-label="Ver ${esc(p.titulo)} en GitHub" class="${base} bg-tinta text-carbon transition-colors hover:bg-oro">${gh}Ver en GitHub</a>`
-      : C.mostrarPendientes ? `<span class="${base} border border-dashed border-white/25 text-gris" title="Agrega el enlace en js/config.js">${gh}Ver en GitHub</span>` : '';
-    const demo = p.demo
-      ? `<a href="${esc(p.demo)}" aria-label="Ver demo de ${esc(p.titulo)}" class="${base} border border-white/25 transition-colors hover:border-oro">Demo</a>`
-      : C.mostrarPendientes ? `<span class="${base} border border-dashed border-white/25 text-gris" title="Agrega el enlace en js/config.js">Demo</span>` : '';
+    const base = 'relative inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg px-6 font-medium';
+    const abrir = p.enlace
+      ? `<a href="${esc(p.enlace)}" aria-label="Abrir ${esc(p.titulo)}" class="${base} bg-tinta text-carbon transition-colors hover:bg-oro">Abrir</a>`
+      : C.mostrarPendientes ? `<span class="${base} border border-dashed border-white/25 text-gris" title="Agrega el enlace en js/config.js">Abrir</span>` : '';
     return `<article class="vidrio brillo flex flex-col p-6">
       <div class="flex items-center justify-between gap-3 text-sm">
         <span class="inline-flex items-center gap-2"><i class="h-2.5 w-2.5 rounded-full" style="background:${ESTADOS[p.estado] || ORO}"></i>${esc(p.estado)}</span>
@@ -53,7 +49,7 @@
       <h3 class="mt-4 break-words font-titulo text-[1.4rem] font-semibold leading-tight">${esc(p.titulo)}</h3>
       <p class="mt-2.5 flex-1 leading-relaxed text-gris">${esc(p.descripcion)}</p>
       <ul class="mt-5 flex list-none flex-wrap gap-2 p-0">${p.tecnologias.map((t) => `<li class="rounded-md bg-oro/15 px-2.5 py-1 text-sm text-[#F0D596]">${esc(t)}</li>`).join('')}</ul>
-      <div class="mt-6 flex flex-wrap gap-2.5">${repo}${demo}</div>
+      <div class="mt-6 flex flex-wrap gap-2.5">${abrir}</div>
     </article>`;
   };
 

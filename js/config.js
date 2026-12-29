@@ -5,7 +5,7 @@
    - Con mostrarPendientes: false, los enlaces vacíos se ocultan.
    ========================================================================== */
 window.CONFIG = {
-  nombre: "Marcosanchez80",                      // ← nombre o marca (logo y footer)
+  nombre: "Fábrica de Traders",                  // ← nombre o marca (logo y footer)
   github: "https://github.com/Marcosanchez80",   // ← tu perfil de GitHub
 
   // ← IMAGEN PRINCIPAL: copia tu archivo en /assets y cambia la ruta.
@@ -26,38 +26,34 @@ window.CONFIG = {
   /* PROYECTOS: copia y pega un bloque { ... } para agregar otra tarjeta.
      tipo:    "bot" | "indicador" | "backtesting" | "plataforma"  (lo usan los filtros)
      estado:  "Código público" | "Open Source" | "Bot Activo" | "Indicador" | "En desarrollo"
-     repo:    enlace al repositorio de GitHub
-     demo:    enlace a la demostración (opcional)
+     enlace:  dirección que abre el botón "Abrir"
      ejemplo: true muestra la marca "Ejemplo"; bórralo cuando sea un proyecto real */
   proyectos: [
     {
-      titulo: "graficos",
+      titulo: "Fábrica de Traders - Gráficos",
       tipo: "plataforma",
       estado: "Open Source",
       tecnologias: ["TypeScript", "Pine Script"],
       descripcion: "Plataforma de gráficos que corre en el navegador y ejecuta Pine Script, con datos de mercado reales y series macroeconómicas.",
-      repo: "https://github.com/Marcosanchez80/graficos",
-      demo: "https://marcosanchez80.github.io/graficos/",
+      enlace: "https://marcosanchez80.github.io/graficos/",
     },
     {
-      titulo: "biblioteca-trader",
+      titulo: "Fábrica de Traders - Biblioteca",
       tipo: "plataforma",
       estado: "Código público",
       tecnologias: ["JavaScript", "HTML", "CSS"],
       descripcion: "Biblioteca de trading con obras gratuitas en español, enlazadas siempre a la fuente que las ofrece legalmente.",
-      repo: "https://github.com/Marcosanchez80/biblioteca-trader",
-      demo: "https://marcosanchez80.github.io/biblioteca-trader/",
+      enlace: "https://marcosanchez80.github.io/biblioteca-trader/",
     },
 
     /* PLANTILLA: copia este bloque fuera del comentario y rellénalo
     {
-      titulo: "nombre-del-repo",
+      titulo: "Fábrica de Traders - Nombre",
       tipo: "bot",
       estado: "Bot Activo",
       tecnologias: ["Python"],
       descripcion: "Qué hace la estrategia o herramienta, en una o dos frases.",
-      repo: "https://github.com/TU_USUARIO/TU_REPO",
-      demo: "",
+      enlace: "https://marcosanchez80.github.io/TU_REPO/",
     },
     */
   ],
