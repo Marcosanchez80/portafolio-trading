@@ -8,7 +8,6 @@
 
   /* ---------- Datos generales ---------- */
   $$('[data-nombre]').forEach((e) => (e.textContent = C.nombre));
-  $$('[data-github]').forEach((e) => (e.href = C.github));
   $$('[data-markets]').forEach((e) => (e.href = C.markets));
   $$('[data-practica]').forEach((e) => (e.href = C.practica));
   if ($('#imagen-hero').getAttribute('src') !== C.imagenHero) $('#imagen-hero').src = C.imagenHero;
@@ -19,6 +18,8 @@
       ? `<a class="enlace" href="${esc(r.url)}">${esc(r.nombre)}</a>`
       : `<span class="inline-flex min-h-[44px] items-center text-gris/70" title="Agrega el enlace en js/config.js">${esc(r.nombre)} (pendiente)</span>`)
     .join('');
+
+  $('[data-redes]').hidden = !$('#redes').childElementCount;
 
   /* ---------- Menú móvil ---------- */
   const menu = $('#menu'), boton = $('#abrir-menu');

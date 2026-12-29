@@ -17,11 +17,6 @@
 </head>
 <body class="bg-carbon font-texto text-base text-tinta antialiased">
 
-<!-- Icono oficial de GitHub, reutilizado en toda la página -->
-<svg width="0" height="0" class="absolute" aria-hidden="true">
-  <symbol id="ico-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
-</svg>
-
 <!-- ======================= NAVBAR ======================= -->
 <header class="sticky top-0 z-50 border-b border-white/10 bg-carbon/80 backdrop-blur-lg">
   <nav class="marco flex h-[68px] items-center justify-between gap-4" aria-label="Principal">
@@ -39,9 +34,6 @@
       <a class="enlace" href="#sobre-mi">Sobre mí</a>
     </div>
     <div class="flex items-center gap-2">
-      <a data-github href="#" class="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-white/20 px-3.5 font-medium transition-colors hover:border-oro">
-        <svg class="h-5 w-5" aria-hidden="true"><use href="#ico-github"/></svg><span class="hidden sm:inline">GitHub</span><span class="sr-only sm:hidden">Perfil de GitHub</span>
-      </a>
       <button id="abrir-menu" type="button" class="grid h-11 w-11 place-items-center rounded-lg border border-white/20 lg:hidden" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
         <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -61,7 +53,7 @@
       <p class="max-w-[52ch] text-[17px] leading-relaxed text-gris">Bots, indicadores y backtesting para automatizar decisiones de trading con análisis cuantitativo.</p>
       <div class="mt-5 flex flex-wrap gap-3">
         <a href="#proyectos" class="boton metal text-carbon hover:brightness-110">Explorar Proyectos</a>
-        <a data-github href="#" class="boton border border-white/25 bg-carbon/60 hover:border-oro"><svg class="h-5 w-5" aria-hidden="true"><use href="#ico-github"/></svg>Ver Código en GitHub</a>
+        <a href="#empezar" class="boton border border-white/25 bg-carbon/60 hover:border-oro">Probar con cuenta demo</a>
       </div>
     </div>
   </div>
@@ -178,7 +170,6 @@
       <!-- TU BIOGRAFÍA: edita estos dos párrafos -->
       <p class="mt-5 max-w-[60ch] text-[17px] leading-relaxed">Desarrollo herramientas de trading: indicadores, bots y plataformas para analizar mercados y poner a prueba ideas antes de arriesgar capital.</p>
       <p class="mt-4 max-w-[60ch] leading-relaxed text-gris">Cada estrategia pasa por un backtest con comisiones incluidas. Si no se sostiene fuera de la muestra, se descarta y se documenta el porqué.</p>
-      <a data-github href="#" class="boton mt-7 border border-white/25 hover:border-oro"><svg class="h-5 w-5" aria-hidden="true"><use href="#ico-github"/></svg>Ver mi perfil</a>
     </div>
     <!-- TUS HERRAMIENTAS: edita, quita o agrega filas -->
     <dl class="m-0 self-center divide-y divide-white/10 border-y border-white/10">
@@ -199,7 +190,7 @@
       <nav aria-label="Enlaces rápidos"><h2 class="font-semibold">Enlaces rápidos</h2>
         <div class="mt-1 grid grid-cols-2 gap-x-8"><a class="enlace" href="#inicio">Inicio</a><a class="enlace" href="#proyectos">Proyectos</a><a class="enlace" href="#empezar">Empezar</a><a class="enlace" href="#indicadores">Indicadores</a><a class="enlace" href="#tutoriales" data-tutoriales hidden>Tutoriales</a><a class="enlace" href="#metodologia">Metodología</a><a class="enlace" href="#sobre-mi">Sobre mí</a></div>
       </nav>
-      <nav aria-label="Redes sociales"><h2 class="font-semibold">Redes sociales</h2><div id="redes" class="mt-1 grid grid-cols-2 gap-x-8"></div></nav>
+      <nav aria-label="Redes sociales" data-redes><h2 class="font-semibold">Redes sociales</h2><div id="redes" class="mt-1 grid grid-cols-2 gap-x-8"></div></nav>
     </div>
     <!-- AVISO LEGAL -->
     <p class="mt-10 max-w-[95ch] border-t border-white/10 pt-6 text-sm leading-relaxed text-gris"><strong class="text-tinta">Aviso legal.</strong> El contenido y el código de este sitio tienen fines educativos y de desarrollo de software. No constituyen asesoría financiera ni una recomendación de compra o venta. Operar en los mercados implica riesgo de perder el capital, y los resultados pasados o simulados no garantizan resultados futuros.</p>

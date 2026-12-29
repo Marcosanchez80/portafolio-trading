@@ -6,7 +6,6 @@
    ========================================================================== */
 window.CONFIG = {
   nombre: "Fábrica de Traders",                  // ← nombre o marca (logo y footer)
-  github: "https://github.com/Marcosanchez80",   // ← tu perfil de GitHub
 
   // ← SECCIÓN «EMPEZAR»: tu enlace de referido y dónde practicar sin dinero
   markets: "https://markets.xyz/join/smartytrader",
@@ -19,9 +18,8 @@ window.CONFIG = {
 
   mostrarPendientes: false,                      // true muestra los enlaces vacíos como pendientes
 
-  // ← REDES SOCIALES: pega la URL completa entre las comillas
+  // ← REDES SOCIALES: pega la URL completa entre las comillas. Sin ninguna, el bloque no aparece.
   redes: [
-    { nombre: "GitHub",      url: "https://github.com/Marcosanchez80" },
     { nombre: "TradingView", url: "" },          // https://www.tradingview.com/u/TU_USUARIO/
     { nombre: "X",           url: "" },          // https://x.com/TU_USUARIO
     { nombre: "LinkedIn",    url: "" },          // https://www.linkedin.com/in/TU_USUARIO
@@ -44,7 +42,7 @@ window.CONFIG = {
     {
       titulo: "Fábrica de Traders - Gráficos",
       tipo: "plataforma",
-      estado: "Open Source",
+      estado: "En línea",
       tecnologias: ["TypeScript", "Pine Script"],
       descripcion: "Plataforma de gráficos que corre en el navegador y ejecuta Pine Script, con datos de mercado reales y series macroeconómicas.",
       enlace: "https://marcosanchez80.github.io/graficos/",
@@ -52,7 +50,7 @@ window.CONFIG = {
     {
       titulo: "Fábrica de Traders - Biblioteca",
       tipo: "plataforma",
-      estado: "Código público",
+      estado: "En línea",
       tecnologias: ["JavaScript", "HTML", "CSS"],
       descripcion: "Biblioteca de trading con obras gratuitas en español, enlazadas siempre a la fuente que las ofrece legalmente.",
       enlace: "https://marcosanchez80.github.io/biblioteca-trader/",
