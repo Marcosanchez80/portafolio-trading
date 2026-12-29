@@ -9,6 +9,8 @@
   /* ---------- Datos generales ---------- */
   $$('[data-nombre]').forEach((e) => (e.textContent = C.nombre));
   $$('[data-github]').forEach((e) => (e.href = C.github));
+  $$('[data-markets]').forEach((e) => (e.href = C.markets));
+  $$('[data-practica]').forEach((e) => (e.href = C.practica));
   if ($('#imagen-hero').getAttribute('src') !== C.imagenHero) $('#imagen-hero').src = C.imagenHero;
   $('#anio').textContent = new Date().getFullYear();
   $('#redes').innerHTML = C.redes

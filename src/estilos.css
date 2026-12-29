@@ -9,7 +9,7 @@
   .boton   { @apply inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-lg px-5 font-semibold transition-colors; }
   /* Tarjeta de vidrio: fondo translúcido, desenfoque y borde fino */
   .vidrio  { @apply rounded-2xl border border-white/10 bg-white/[.045] backdrop-blur-md; }
-  .enlace  { @apply inline-flex min-h-[44px] items-center text-gris transition-colors hover:text-tinta; }
+  .enlace  { @apply inline-flex whitespace-nowrap min-h-[44px] items-center text-gris transition-colors hover:text-tinta; }
 }
 
 body { margin: 0; background: #0B0E11; color: #F2F4F3; color-scheme: dark; overflow-x: clip; }

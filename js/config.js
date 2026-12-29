@@ -8,6 +8,10 @@ window.CONFIG = {
   nombre: "Fábrica de Traders",                  // ← nombre o marca (logo y footer)
   github: "https://github.com/Marcosanchez80",   // ← tu perfil de GitHub
 
+  // ← SECCIÓN «EMPEZAR»: tu enlace de referido y dónde practicar sin dinero
+  markets: "https://markets.xyz/join/smartytrader",
+  practica: "https://marcosanchez80.github.io/graficos/",
+
   // ← IMAGEN PRINCIPAL: copia tu archivo en /assets y cambia la ruta.
   //   Ideal: horizontal (16:9), con fondo negro o transparente; el negro se funde con la página.
   imagenHero: "assets/hero-toro-vs-oso.webp",
